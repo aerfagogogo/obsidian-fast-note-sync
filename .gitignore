@@ -38,3 +38,23 @@ folderSnapshot.json
 conflict-notes/*.remote.md
 conflict-notes/*.base.md
 syncHashMap.json
+
+# 项目归位：本机依赖、构建产物及凭据不入库
+node_modules/
+.build/
+build/
+DerivedData/
+__pycache__/
+*.pyc
+.env.*
+!.env.example
+!.env.sample
+*.p8
+*.p12
+*.mobileprovision
+*.xcarchive/
+*.dSYM/
+*.ipa
+*.dmg
+*.app/
+*.xcresult/
